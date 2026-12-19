@@ -52,7 +52,7 @@ img {
   top: 0;
   z-index: 10;
   display: flex;
-  flex-direction: column;      /* HP: logo di atas menu */
+  flex-direction: column;        /* HP: logo di atas menu */
   align-items: center;
   gap: 0.5rem;
   padding: 1rem;
@@ -202,6 +202,11 @@ img {
   color: var(--warna-utama);
 }
 
+.tombol-kartu {
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
 /* ---------- 8. Tabel ---------- */
 table {
   width: 100%;
@@ -315,5 +320,113 @@ input[type="checkbox"] {
 
   * {
     transition: none !important;
+  }
+}
+
+/* ---------- 12. Komponen interaktif (Modul 3) ---------- */
+.kontrol-katalog {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tombol-filter {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--warna-utama);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--warna-utama);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tombol-filter:hover,
+.tombol-filter.aktif {
+  background-color: var(--warna-utama);
+  color: #ffffff;
+}
+
+.info-jumlah {
+  color: var(--warna-teks-lembut);
+  font-size: 0.95rem;
+}
+
+.label-kategori {
+  align-self: flex-start;
+  margin-bottom: 0.5rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background-color: var(--warna-krem);
+  color: #6a4a00;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pesan-error {
+  margin: 0;
+  color: #b00020;
+  font-size: 0.9rem;
+}
+
+.pesan-error:empty {
+  display: none;                 /* sembunyikan jika belum ada pesan */
+}
+
+[aria-invalid="true"] {
+  border-color: #b00020;
+  background-color: #fff5f6;
+}
+
+[aria-invalid="true"]:focus {
+  outline: 2px solid #4a0010;
+  outline-offset: 1px;
+}
+
+[aria-invalid="true"]:-webkit-autofill,
+[aria-invalid="true"]:-webkit-autofill:hover,
+[aria-invalid="true"]:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #fff5f6 inset;
+  box-shadow: 0 0 0 1000px #fff5f6 inset;
+}
+
+.hasil-pesan {
+  max-width: 40rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-left: 6px solid var(--warna-aksen);
+  border-radius: var(--radius);
+  background-color: var(--warna-kartu);
+  box-shadow: var(--bayangan);
+}
+
+.hasil-pesan h2 {
+  margin-top: 0;
+}
+
+.hasil-pesan pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+}
+
+@media (min-width: 768px) {
+  .kontrol-katalog {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .kontrol-katalog .kolom {
+    flex: 1;
+    max-width: 22rem;
   }
 }
