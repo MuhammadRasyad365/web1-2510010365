@@ -38,4 +38,4 @@ Penggunaan asisten AI dicatat di [LOG-AI.md](LOG-AI.md).
 
 ## Penulis
 
-Nama Mahasiswa · NPM · Kelas
+Muhammad Rasyad · 2510010365 · Kelas 3G TI REG MALAM BJM
