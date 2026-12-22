@@ -4,7 +4,7 @@ Situs Pembelian Kain Sasirangan Banjar, Kalimantan Selatan dan Jadwal Salat Banj
 Situs web ini dibuat sebagai proyek **Praktikum Pemrograman Web 1**, Program Studi Teknik Informatika,
 Universitas Islam Kalimantan Muhammad Arsyad Al Banjari (UNISKA MAB).
 
-**Demo langsung:** https://username.github.io/web1-2510010365/
+**Demo langsung:** https://muhammadrasyad365.github.io/web1-2510010365/
 
 ## Fitur
 
