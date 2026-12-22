@@ -10,7 +10,9 @@
     <title>Sasirangan Banua | Kain Khas Banjar</title>
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
     <script src="js/katalog.js" defer></script>
+    <script src="js/jadwal-salat.js" defer></script>
   </head>
   <body>
     <!-- ========== HEADER & NAVIGASI ========== -->
@@ -135,6 +137,16 @@
             </tr>
           </tbody>
         </table>
+      </section>
+
+      <!-- ========== JADWAL SALAT (data dari API) ========== -->
+      <section class="bagian" id="jadwal">
+        <div class="jadwal-salat" id="jadwal-salat">
+          <h2>Jadwal Salat Banjarmasin Hari Ini</h2>
+          <p class="status" aria-live="polite">Memuat jadwal salat...</p>
+          <ul class="daftar-waktu" hidden></ul>
+          <p class="sumber">Sumber data: API MyQuran (jadwal Kemenag RI).</p>
+        </div>
       </section>
     </main>
 
